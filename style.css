@@ -140,3 +140,17 @@
 .work-section a.website-project{display:block!important;position:relative;padding:0!important;overflow:hidden;background:#e9edf2;cursor:pointer}
 .work-section a.website-project .website-preview-image{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
 .work-section a.website-project .website-open{z-index:2}
+
+/* Spill the Beans reflection book portfolio cover */
+.work-section .spill-beans-project{display:flex;align-items:center;justify-content:center;padding:7%;background:linear-gradient(135deg,#e9d9c4 0%,#c6a98c 48%,#8c6a58 100%);text-decoration:none;cursor:pointer}
+.spill-beans-cover{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:72%;height:88%;padding:24px 16px;background:linear-gradient(155deg,#f8f1e6,#e8d7c1);color:#43352d;box-shadow:12px 15px 28px rgba(35,22,15,.25),inset 5px 0 0 rgba(91,65,48,.12);text-align:center;transform:rotate(-2deg);transition:transform .45s ease}
+.spill-beans-project:hover .spill-beans-cover{transform:rotate(0) translateY(-4px)}
+.spill-beans-kicker{font-size:clamp(7px,.9vw,10px);letter-spacing:.2em;font-weight:700}
+.spill-beans-title{margin:12px 0 8px;font-family:Georgia,serif;font-size:clamp(28px,4.3vw,54px);line-height:.92;letter-spacing:-.06em}
+.spill-beans-title em{color:#9a624b;font-weight:400}
+.spill-beans-rule{width:42%;height:1px;background:#9a795f;margin:10px 0}
+.spill-beans-subtitle{font-size:clamp(8px,1vw,12px);letter-spacing:.22em;font-weight:700}
+.spill-beans-leaf{margin-top:16px;color:#8c9a70;font-size:clamp(20px,3vw,34px)}
+.spill-beans-open{position:absolute;right:12px;bottom:12px;padding:9px 12px;background:rgba(255,255,255,.95);border-radius:4px;color:#26323b;font-size:9px;font-weight:700;letter-spacing:.05em;opacity:0;transform:translateY(4px);transition:.25s}
+.spill-beans-project:hover .spill-beans-open,.spill-beans-project:focus-visible .spill-beans-open{opacity:1;transform:none}
+@media(max-width:640px){.spill-beans-open{opacity:1;transform:none}.spill-beans-cover{width:76%;height:88%}}
